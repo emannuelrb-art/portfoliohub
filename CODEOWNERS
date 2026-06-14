@@ -1,0 +1,10 @@
+# CODEOWNERS — PortfolioHUB
+#
+# Define quem e responsavel por revisar o codigo deste repositorio.
+# Quando um Pull Request altera arquivos correspondentes a um padrao
+# abaixo, o owner indicado e automaticamente solicitado como revisor.
+#
+# Sintaxe: <padrao> <@usuario>
+
+# Owner de todo o repositorio
+* @emannuelrb

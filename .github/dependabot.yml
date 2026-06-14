@@ -1,0 +1,12 @@
+version: 2
+updates:
+  # Mantem as GitHub Actions usadas no workflow sempre atualizadas
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+    commit-message:
+      prefix: "chore"
+    labels:
+      - "dependencies"
+      - "github-actions"

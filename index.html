@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- SEO basico -->
+  <title>PortfolioHUB | Emannuel</title>
+  <meta name="description"
+    content="PortfolioHUB - portfolio de Emannuel, especialista em IA generativa, branding e automacao. Projetos, skills e contato em uma plataforma unica." />
+  <meta name="author" content="Emannuel" />
+  <meta name="theme-color" content="#0a0a0f" />
+
+  <!-- Open Graph (compartilhamento em redes) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="PortfolioHUB | Emannuel" />
+  <meta property="og:description"
+    content="Especialista em IA, Branding e Automacao. Conheca os projetos de Emannuel." />
+  <meta property="og:url" content="https://emannuelrb.github.io/portfoliohub/" />
+  <meta property="og:site_name" content="PortfolioHUB" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PortfolioHUB | Emannuel" />
+  <meta name="twitter:description"
+    content="Especialista em IA, Branding e Automacao. Conheca os projetos de Emannuel." />
+
+  <!-- Estilos -->
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+
+<body>
+  <!-- Link de pulo para acessibilidade (teclado) -->
+  <a class="skip-link" href="#conteudo">Pular para o conteudo</a>
+
+  <!-- ====================== HEADER / NAV FIXO ====================== -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="#topo" aria-label="PortfolioHUB - inicio">
+        <span class="logo__marca" aria-hidden="true">P</span>
+        <span>Portfolio<span class="texto-gradiente">HUB</span></span>
+      </a>
+
+      <!-- Botao do menu mobile -->
+      <button class="nav-toggle" id="nav-toggle" type="button"
+        aria-label="Abrir menu de navegacao" aria-controls="nav" aria-expanded="false">
+        <span class="nav-toggle__barra" aria-hidden="true"></span>
+      </button>
+
+      <!-- Navegacao -->
+      <nav class="nav" id="nav" aria-label="Navegacao principal">
+        <ul class="nav__lista">
+          <li><a class="nav__link" href="#sobre">Sobre</a></li>
+          <li><a class="nav__link" href="#projetos">Projetos</a></li>
+          <li><a class="nav__link" href="#skills">Skills</a></li>
+          <li><a class="nav__link" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Ancora de topo -->
+  <span id="topo"></span>
+
+  <main id="conteudo">
+    <!-- ====================== HERO ====================== -->
+    <section class="hero" aria-labelledby="hero-titulo">
+      <div class="container">
+        <span class="eyebrow reveal">Portfolio Pessoal</span>
+        <h1 class="hero__nome reveal" id="hero-titulo">
+          Emannuel
+        </h1>
+        <p class="hero__headline reveal">
+          Especialista em <span class="texto-gradiente">IA, Branding e Automacao</span>.
+          Transformo ideias em produtos, marcas e fluxos inteligentes.
+        </p>
+        <div class="hero__ctas reveal">
+          <a class="btn btn--primario" href="#projetos">Ver projetos</a>
+          <a class="btn btn--secundario" href="#contato">Entrar em contato</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SOBRE ====================== -->
+    <section class="secao sobre" id="sobre" aria-labelledby="sobre-titulo">
+      <div class="container">
+        <span class="eyebrow reveal">Sobre</span>
+        <h2 class="secao__titulo reveal" id="sobre-titulo">Quem esta por tras do HUB</h2>
+
+        <div class="sobre__grid">
+          <div class="sobre__texto reveal">
+            <p>
+              Sou Emannuel, fundador da agencia Porta 164. Trabalho na fronteira entre
+              criatividade e tecnologia: crio imagens e videos com IA generativa,
+              construo identidades de marca com metodo e automatizo processos que
+              poupam horas de trabalho manual.
+            </p>
+            <p>
+              Cada projeto deste HUB nasceu de um problema real - de apps desktop a
+              assistentes de voz, de auditorias de dados a pipelines 3D. Meu foco e
+              entregar solucoes que unem estrategia, design e codigo.
+            </p>
+          </div>
+
+          <div class="sobre__stats reveal">
+            <div class="stat">
+              <div class="stat__numero texto-gradiente">6+</div>
+              <div class="stat__rotulo">Projetos ativos</div>
+            </div>
+            <div class="stat">
+              <div class="stat__numero texto-gradiente">3</div>
+              <div class="stat__rotulo">Areas de atuacao</div>
+            </div>
+            <div class="stat">
+              <div class="stat__numero texto-gradiente">IA</div>
+              <div class="stat__rotulo">No centro do fluxo</div>
+            </div>
+            <div class="stat">
+              <div class="stat__numero texto-gradiente">100%</div>
+              <div class="stat__rotulo">Sob medida</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== PROJETOS ====================== -->
+    <section class="secao projetos" id="projetos" aria-labelledby="projetos-titulo">
+      <div class="container">
+        <span class="eyebrow reveal">Projetos</span>
+        <h2 class="secao__titulo reveal" id="projetos-titulo">O que eu construi</h2>
+        <p class="secao__intro reveal">
+          Uma selecao de projetos reais que combinam IA, automacao, design e
+          desenvolvimento. Os cards sao renderizados dinamicamente via JavaScript.
+        </p>
+
+        <!-- Os cards sao inseridos por assets/script.js a partir de PROJETOS -->
+        <div class="projetos__grid" id="projetos-grid">
+          <!-- conteudo dinamico -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== SKILLS ====================== -->
+    <section class="secao skills" id="skills" aria-labelledby="skills-titulo">
+      <div class="container">
+        <span class="eyebrow reveal">Skills</span>
+        <h2 class="secao__titulo reveal" id="skills-titulo">Ferramentas e areas</h2>
+        <p class="secao__intro reveal">
+          Tecnologias e disciplinas que uso no dia a dia, organizadas por categoria.
+        </p>
+
+        <div class="skills__grupos">
+          <div class="skill-grupo reveal">
+            <h3 class="skill-grupo__titulo">Inteligencia Artificial</h3>
+            <div class="chips">
+              <span class="chip">IA Generativa</span>
+              <span class="chip">Gemini</span>
+              <span class="chip">Imagem &amp; Video</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">Agentes</span>
+            </div>
+          </div>
+
+          <div class="skill-grupo reveal">
+            <h3 class="skill-grupo__titulo">Desenvolvimento</h3>
+            <div class="chips">
+              <span class="chip">HTML / CSS / JS</span>
+              <span class="chip">Next.js</span>
+              <span class="chip">Electron</span>
+              <span class="chip">Supabase</span>
+              <span class="chip">Playwright</span>
+            </div>
+          </div>
+
+          <div class="skill-grupo reveal">
+            <h3 class="skill-grupo__titulo">Branding &amp; Design</h3>
+            <div class="chips">
+              <span class="chip">Identidade Visual</span>
+              <span class="chip">Estrategia de Marca</span>
+              <span class="chip">Metodo C.A.L.M.</span>
+              <span class="chip">Direcao Criativa</span>
+            </div>
+          </div>
+
+          <div class="skill-grupo reveal">
+            <h3 class="skill-grupo__titulo">Automacao</h3>
+            <div class="chips">
+              <span class="chip">Workflows</span>
+              <span class="chip">Scraping</span>
+              <span class="chip">Pipelines 3D</span>
+              <span class="chip">Integracoes</span>
+            </div>
+          </div>
+
+          <div class="skill-grupo reveal">
+            <h3 class="skill-grupo__titulo">3D &amp; Visual</h3>
+            <div class="chips">
+              <span class="chip">Blender</span>
+              <span class="chip">Render Realista</span>
+              <span class="chip">Planta 2D &rarr; 3D</span>
+            </div>
+          </div>
+
+          <div class="skill-grupo reveal">
+            <h3 class="skill-grupo__titulo">Conteudo</h3>
+            <div class="chips">
+              <span class="chip">Carrosseis</span>
+              <span class="chip">Copywriting</span>
+              <span class="chip">Social Media</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================== CONTATO ====================== -->
+    <section class="secao contato" id="contato" aria-labelledby="contato-titulo">
+      <div class="container">
+        <span class="eyebrow reveal">Contato</span>
+        <h2 class="secao__titulo reveal" id="contato-titulo">Vamos construir algo juntos</h2>
+        <p class="secao__intro reveal" style="margin-inline:auto;">
+          Tem um projeto de IA, marca ou automacao em mente? Fala comigo.
+        </p>
+
+        <div class="contato__links reveal">
+          <a class="contato-link" href="mailto:emannuelrb2@gmail.com" aria-label="Enviar e-mail">
+            <span class="contato-link__icone" aria-hidden="true">&#9993;</span>
+            <span>E-mail</span>
+          </a>
+          <a class="contato-link" href="https://github.com/emannuelrb" target="_blank"
+            rel="noopener noreferrer" aria-label="Perfil no GitHub (abre em nova aba)">
+            <span class="contato-link__icone" aria-hidden="true">&#9733;</span>
+            <span>GitHub</span>
+          </a>
+          <a class="contato-link" href="https://www.linkedin.com/in/emannuelrb" target="_blank"
+            rel="noopener noreferrer" aria-label="Perfil no LinkedIn (abre em nova aba)">
+            <span class="contato-link__icone" aria-hidden="true">&#128188;</span>
+            <span>LinkedIn</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================== FOOTER ====================== -->
+  <footer class="footer">
+    <div class="container">
+      <p>
+        &copy; <span id="ano">2026</span> PortfolioHUB - feito por
+        <a href="https://github.com/emannuelrb" target="_blank" rel="noopener noreferrer">Emannuel</a>.
+        Construido com HTML, CSS e JS puro.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Scripts: dados primeiro, comportamento depois -->
+  <script src="data/projetos.js"></script>
+  <script src="assets/script.js"></script>
+</body>
+</html>
