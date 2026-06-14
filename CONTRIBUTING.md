@@ -102,7 +102,7 @@ O autor responde aos comentarios e ajusta o codigo. O merge so acontece apos apr
 
 ## 5. CODEOWNERS
 
-O arquivo [`CODEOWNERS`](CODEOWNERS) define quem e responsavel por revisar o codigo. Atualmente, **@emannuelrb** e o owner de todo o repositorio (`*`), entao todo Pull Request requer a revisao dele antes do merge. Isso garante um ponto unico de qualidade e responsabilidade sobre o que entra no projeto.
+O arquivo [`CODEOWNERS`](CODEOWNERS) define quem e responsavel por revisar o codigo. Atualmente, **@emannuelrb-art** e o owner de todo o repositorio (`*`), entao todo Pull Request requer a revisao dele antes do merge. Isso garante um ponto unico de qualidade e responsabilidade sobre o que entra no projeto.
 
 ---
 

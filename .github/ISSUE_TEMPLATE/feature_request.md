@@ -3,7 +3,7 @@ name: Sugerir funcionalidade
 about: Proponha uma nova ideia ou melhoria para o PortfolioHUB
 title: "feat: "
 labels: enhancement
-assignees: emannuelrb
+assignees: emannuelrb-art
 ---
 
 ## Problema ou necessidade

@@ -1,12 +1,12 @@
 # Política de Segurança — PortfolioHUB
 
 Este documento descreve como a segurança é tratada no repositório
-[`emannuelrb/portfoliohub`](https://github.com/emannuelrb/portfoliohub) e como
+[`emannuelrb-art/portfoliohub`](https://github.com/emannuelrb-art/portfoliohub) e como
 reportar problemas de segurança de forma responsável.
 
 O PortfolioHUB é uma aplicação estática (HTML + CSS + JavaScript puro)
 hospedada no GitHub Pages em
-[https://emannuelrb.github.io/portfoliohub/](https://emannuelrb.github.io/portfoliohub/).
+[https://emannuelrb-art.github.io/portfoliohub/](https://emannuelrb-art.github.io/portfoliohub/).
 Por ser um site estático, não há backend, banco de dados ou autenticação de
 usuários finais. Ainda assim, mantenho uma postura ativa de segurança sobre o
 **código**, as **dependências** e o **fluxo de publicação**.

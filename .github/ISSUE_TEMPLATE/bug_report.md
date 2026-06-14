@@ -3,7 +3,7 @@ name: Reportar bug
 about: Relate um problema para ajudar a melhorar o PortfolioHUB
 title: "fix: "
 labels: bug
-assignees: emannuelrb
+assignees: emannuelrb-art
 ---
 
 ## Descricao do bug

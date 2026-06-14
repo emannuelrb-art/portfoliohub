@@ -1,15 +1,15 @@
 # PortfolioHUB
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Deploy GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-222?logo=github)](https://emannuelrb.github.io/portfoliohub/)
+[![Deploy GitHub Pages](https://img.shields.io/badge/Deploy-GitHub%20Pages-222?logo=github)](https://emannuelrb-art.github.io/portfoliohub/)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](#tecnologias)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)](#tecnologias)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](#tecnologias)
 
 > Plataforma centralizada para exibir e gerenciar projetos e portfolios digitais — um hub único onde meus trabalhos ficam organizados, acessiveis e prontos para compartilhar.
 
-- **Site (producao):** https://emannuelrb.github.io/portfoliohub/
-- **Repositorio:** https://github.com/emannuelrb/portfoliohub
+- **Site (producao):** https://emannuelrb-art.github.io/portfoliohub/
+- **Repositorio:** https://github.com/emannuelrb-art/portfoliohub
 
 ---
 
@@ -27,7 +27,7 @@ O site e estatico (HTML, CSS e JavaScript puro), sem nenhum framework, justament
 
 <!-- ![Screenshot do PortfolioHUB](assets/screenshot.png) -->
 
-🔗 **Site no ar:** https://emannuelrb.github.io/portfoliohub/
+🔗 **Site no ar:** https://emannuelrb-art.github.io/portfoliohub/
 
 ---
 
@@ -52,7 +52,7 @@ Como o site e 100% estatico, basta servir a pasta raiz. Eu uso uma das opcoes ab
 
 ```bash
 # Clonar o repositorio
-git clone https://github.com/emannuelrb/portfoliohub.git
+git clone https://github.com/emannuelrb-art/portfoliohub.git
 cd portfoliohub
 # Abrir o index.html no navegador (Windows)
 start index.html
@@ -83,7 +83,7 @@ O deploy e **automatico**. Configurei um workflow do GitHub Actions (`.github/wo
 
 Para ativar (uma vez): **Settings -> Pages -> Build and deployment -> Source: GitHub Actions**.
 
-A partir dai, todo commit na `main` atualiza o site em https://emannuelrb.github.io/portfoliohub/.
+A partir dai, todo commit na `main` atualiza o site em https://emannuelrb-art.github.io/portfoliohub/.
 
 ---
 
