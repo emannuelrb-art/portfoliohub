@@ -7,55 +7,55 @@
  *   {
  *     titulo:   string  -> nome do projeto
  *     descricao:string  -> resumo curto (1 a 2 linhas)
- *     tags:     string[]-> tecnologias / areas
+ *     tags:     string[]-> tecnologias usadas
  *     destaque: boolean -> true coloca o card em evidencia (borda + selo)
  *   }
  *
  * O array e consumido por assets/script.js, que renderiza os cards.
- * Mantenho os dados separados do JS de comportamento para facilitar a edicao.
+ * Sao projetos de estudo que fiz durante a faculdade.
  * ----------------------------------------------------------------------------
  */
 const PROJETOS = [
   {
-    titulo: "Carrosel Studio",
+    titulo: "Lista de Tarefas",
     descricao:
-      "App desktop em Electron com IA Gemini que cria carrosseis de conteudo prontos para publicar, do roteiro ao design.",
-    tags: ["Electron", "IA", "Design"],
+      "App de to-do list que salva as tarefas no navegador (localStorage). Da para adicionar, marcar como feita e remover.",
+    tags: ["HTML", "CSS", "JavaScript"],
     destaque: true
   },
   {
-    titulo: "Jarvis",
+    titulo: "Calculadora Web",
     descricao:
-      "Assistente de voz maos-livres para o carro (Android + iOS) com cerebro local e gate de autorizacao por commit fisico.",
-    tags: ["Voz", "IA", "Mobile"],
-    destaque: true
-  },
-  {
-    titulo: "Ultra-Inspecao",
-    descricao:
-      "Ferramenta de auditoria profissional de perfis de Instagram: coleta dados reais e gera diagnostico estrategico.",
-    tags: ["Automacao", "Data", "Playwright"],
+      "Calculadora simples feita com JavaScript, praticando manipulacao do DOM e tratamento de eventos de clique.",
+    tags: ["JavaScript", "DOM"],
     destaque: false
   },
   {
-    titulo: "Porta 164",
+    titulo: "Quiz de Perguntas",
     descricao:
-      "Agencia de branding e identidade visual com metodo proprio C.A.L.M. para construir marcas com estrategia antes da estetica.",
-    tags: ["Branding", "Estrategia"],
+      "Jogo de perguntas e respostas com pontuacao no final. Exercicio de logica de programacao e estruturas condicionais.",
+    tags: ["JavaScript", "Logica"],
     destaque: true
   },
   {
-    titulo: "Pipeline 3D Arquitetura",
+    titulo: "Pagina de Cadastro",
     descricao:
-      "Automacao que converte planta baixa 2D em render 3D realista no Blender, encurtando horas de modelagem manual.",
-    tags: ["Blender", "Automacao", "3D"],
+      "Formulario de cadastro com validacao dos campos (e-mail, senha) feita no proprio navegador antes do envio.",
+    tags: ["HTML", "CSS", "Validacao"],
     destaque: false
   },
   {
-    titulo: "Mapa do CRO",
+    titulo: "Galeria de Imagens",
     descricao:
-      "Plataforma SaaS de revalidacao medica construida em Next.js + Supabase, com cronograma, questionarios e niveis.",
-    tags: ["Next.js", "Supabase", "SaaS"],
+      "Galeria de fotos responsiva usando CSS Grid, que se adapta do celular ao desktop sem quebrar o layout.",
+    tags: ["CSS", "Grid", "Responsivo"],
+    destaque: true
+  },
+  {
+    titulo: "Conversor de Unidades",
+    descricao:
+      "Pequeno conversor (temperatura e medidas) que mostra o resultado em tempo real conforme eu digito.",
+    tags: ["JavaScript", "DOM"],
     destaque: false
   }
 ];
