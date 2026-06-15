@@ -1,6 +1,6 @@
 /* ============================================================================
    PortfolioHUB - styles.css
-   Estetica "old money": marfim + preto, tipografia serifada, linhas finas,
+   Estetica "old money": marfim + preto, tipografia sem serifa, linhas finas,
    muito espaco em branco, sem gradientes nem cantos arredondados.
    HTML/CSS/JS puro.
    ============================================================================ */
@@ -13,7 +13,7 @@
   --line:      #d8d1c2;   /* hairline clara */
   --line-ink:  #1b1916;   /* hairline forte */
 
-  --serif: Georgia, "Times New Roman", "Iowan Old Style", serif;
+  --serif: "Helvetica Neue", Arial, "Segoe UI", sans-serif;
   --sans:  "Helvetica Neue", Arial, sans-serif;
 
   --container: 1080px;
