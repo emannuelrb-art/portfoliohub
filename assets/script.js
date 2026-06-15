@@ -26,12 +26,12 @@
      Cada projeto recebe um gradiente diferente, de forma ciclica.
      ------------------------------------------------------------------------- */
   const GRADIENTES = [
-    "linear-gradient(135deg, #7c5cff 0%, #2dd4bf 100%)",
-    "linear-gradient(135deg, #f472b6 0%, #7c5cff 100%)",
-    "linear-gradient(135deg, #2dd4bf 0%, #3b82f6 100%)",
-    "linear-gradient(135deg, #fb923c 0%, #f472b6 100%)",
-    "linear-gradient(135deg, #818cf8 0%, #06b6d4 100%)",
-    "linear-gradient(135deg, #34d399 0%, #7c5cff 100%)"
+    "#1b1916",
+    "#3a352e",
+    "#2b2824",
+    "#4a443a",
+    "#23211d",
+    "#34302a"
   ];
 
   /* -------------------------------------------------------------------------
